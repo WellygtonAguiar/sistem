@@ -1,0 +1,10 @@
+{
+  "name": "redirect-link",
+  "version": "1.0.0",
+  "description": "Site simples para redirecionamento com link editável",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}

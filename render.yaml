@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: redirect-link
+    runtime: node
+    plan: free
+    buildCommand: "echo 'Sem build'"
+    startCommand: "node server.js"
+    autoDeploy: true
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: NODE_VERSION
+        value: 22
+    disk:
+      name: redirect-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
